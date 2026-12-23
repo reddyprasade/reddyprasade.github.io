@@ -119,6 +119,33 @@ body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f17
 .timeline-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.25rem 1.5rem; transition: all 0.3s ease; }
 .timeline-card:hover { border-color: #818cf8; box-shadow: 0 4px 20px rgba(79,70,229,0.08); }
 .timeline-year { display: inline-block; background: #eef2ff; color: var(--primary); font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 50px; letter-spacing: 0.05em; }
+.experience-company { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; }
+.brand-mark { width: 44px; height: 44px; flex: 0 0 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #e2e8f0; border-radius: 12px; background: white; color: #334155; font-family: 'Space Grotesk', sans-serif; font-size: 0.78rem; font-weight: 800; letter-spacing: -0.04em; }
+.brand-ey { color: #2e2e38; border-bottom: 4px solid #ffe600; }
+.brand-girikon { color: #fff; background: #2874a6; border-color: #2874a6; font-size: 1.2rem; }
+.brand-sumeru { color: #fff; background: #164e63; border-color: #164e63; font-size: 1.2rem; }
+.brand-cliento { color: #fff; background: #5b4b8a; border-color: #5b4b8a; font-size: 0.7rem; }
+.brand-broadnexus { color: #fff; background: #0f766e; border-color: #0f766e; }
+.brand-iitbx { color: #fff; background: #1e3a8a; border-color: #1e3a8a; font-size: 0.65rem; }
+.client-logo-card { min-height: 92px; display: flex; align-items: center; gap: 1rem; padding: 1rem 1.25rem; border: 1px solid #e2e8f0; border-radius: 14px; background: #fff; transition: all 0.25s ease; }
+.client-logo-card:hover { border-color: #c7d2fe; box-shadow: 0 8px 24px rgba(79,70,229,0.08); transform: translateY(-2px); }
+.client-logo-card h3 { margin-top: 0.15rem; color: #1e293b; font-size: 0.92rem; font-weight: 700; line-height: 1.35; }
+.client-type { color: #64748b; font-size: 0.64rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.brand-rm { color: #fff; background: #4f46e5; border-color: #4f46e5; }
+.brand-tokio { color: #fff; background: #b91c1c; border-color: #b91c1c; }
+.brand-srisri { color: #fff; background: #b45309; border-color: #b45309; font-size: 0.7rem; }
+.brand-txxgl { color: #fff; background: #0f766e; border-color: #0f766e; }
+.brand-ddwaw { color: #fff; background: #6d28d9; border-color: #6d28d9; }
+.brand-genai { color: #fff; background: #0369a1; border-color: #0369a1; }
+.credential-provider-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1rem; }
+.credential-provider-card { padding: 1.15rem; border: 1px solid #e2e8f0; border-radius: 14px; background: white; }
+.credential-provider-header { display: flex; align-items: center; gap: 0.75rem; padding-bottom: 0.85rem; border-bottom: 1px solid #e2e8f0; }
+.credential-provider-mark { color: #fff; background: #4f46e5; border-color: #4f46e5; }
+.credential-provider-name { color: #1e293b; font-size: 0.95rem; font-weight: 700; }
+.credential-list { display: flex; flex-direction: column; gap: 0.8rem; margin-top: 0.85rem; }
+.credential-list li { display: flex; flex-direction: column; gap: 0.18rem; }
+.credential-title { color: #334155; font-size: 0.78rem; font-weight: 600; line-height: 1.4; }
+.credential-date, .credential-detail { color: #64748b; font-size: 0.68rem; line-height: 1.35; overflow-wrap: anywhere; }
 
 /* SERVICES */
 .service-card { background: white; border-radius: 16px; padding: 2rem; border: 1px solid #e2e8f0; transition: all 0.3s ease; position: relative; overflow: hidden; }
