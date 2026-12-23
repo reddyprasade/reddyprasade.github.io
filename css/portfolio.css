@@ -119,6 +119,7 @@ body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f17
 .timeline-card { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.25rem 1.5rem; transition: all 0.3s ease; }
 .timeline-card:hover { border-color: #818cf8; box-shadow: 0 4px 20px rgba(79,70,229,0.08); }
 .timeline-year { display: inline-block; background: #eef2ff; color: var(--primary); font-size: 0.72rem; font-weight: 700; padding: 0.2rem 0.6rem; border-radius: 50px; letter-spacing: 0.05em; }
+.expert-badge-icon { width: 40px; height: 40px; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 40px; border-radius: 12px; background: linear-gradient(135deg,var(--primary),var(--secondary)); color: white; font-size: 1.15rem; }
 .experience-company { display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem; }
 .brand-mark { width: 44px; height: 44px; flex: 0 0 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #e2e8f0; border-radius: 12px; background: white; color: #334155; font-family: 'Space Grotesk', sans-serif; font-size: 0.78rem; font-weight: 800; letter-spacing: -0.04em; }
 .brand-ey { color: #2e2e38; border-bottom: 4px solid #ffe600; }
@@ -140,7 +141,7 @@ body { font-family: 'Inter', sans-serif; background-color: #f8fafc; color: #0f17
 .credential-provider-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 1rem; }
 .credential-provider-card { padding: 1.15rem; border: 1px solid #e2e8f0; border-radius: 14px; background: white; }
 .credential-provider-header { display: flex; align-items: center; gap: 0.75rem; padding-bottom: 0.85rem; border-bottom: 1px solid #e2e8f0; }
-.credential-provider-mark { color: #fff; background: #4f46e5; border-color: #4f46e5; }
+.credential-provider-mark { color: #fff; background: #4f46e5; border-color: #4f46e5; font-size: 1rem; }
 .credential-provider-name { color: #1e293b; font-size: 0.95rem; font-weight: 700; }
 .credential-list { display: flex; flex-direction: column; gap: 0.8rem; margin-top: 0.85rem; }
 .credential-list li { display: flex; flex-direction: column; gap: 0.18rem; }
