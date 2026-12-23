@@ -76,43 +76,10 @@
 <!-- ===== HERO SECTION ===== -->
 <section class="hero-section" id="about">
     <div class="hero-grid"></div>
+    <div id="vanta-net" class="hero-vanta-net" aria-hidden="true"></div>
+    <div id="vanta-globe" class="hero-vanta-globe" aria-hidden="true"></div>
     <div class="hero-blob-1"></div>
     <div class="hero-blob-2"></div>
-    <svg class="neural-network-bg" viewBox="0 0 760 640" fill="none" aria-hidden="true" focusable="false">
-        <defs>
-            <linearGradient id="neural-line" x1="62" y1="62" x2="690" y2="590" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#818cf8" stop-opacity=".12"/>
-                <stop offset=".52" stop-color="#67e8f9" stop-opacity=".75"/>
-                <stop offset="1" stop-color="#c4b5fd" stop-opacity=".2"/>
-            </linearGradient>
-            <radialGradient id="neural-node">
-                <stop stop-color="#fff"/>
-                <stop offset=".32" stop-color="#a5f3fc"/>
-                <stop offset="1" stop-color="#818cf8" stop-opacity=".15"/>
-            </radialGradient>
-        </defs>
-        <g class="neural-network-lines" stroke="url(#neural-line)" stroke-width="1.5">
-            <path d="M75 110 210 75 345 150 490 95 655 165"/>
-            <path d="M75 110 120 270 275 255 345 150 420 300 490 95"/>
-            <path d="M120 270 175 440 330 420 420 300 565 330 655 165"/>
-            <path d="M275 255 330 420 510 490 565 330 690 455"/>
-            <path d="M175 440 305 575 510 490 590 610 690 455"/>
-            <path d="M210 75 275 255 565 330"/>
-            <path d="M345 150 510 490"/>
-            <path d="M490 95 565 330 590 610"/>
-        </g>
-        <g class="neural-network-nodes">
-            <circle cx="75" cy="110" r="8"/><circle cx="210" cy="75" r="6"/>
-            <circle cx="345" cy="150" r="10"/><circle cx="490" cy="95" r="7"/>
-            <circle cx="655" cy="165" r="9"/><circle cx="120" cy="270" r="7"/>
-            <circle cx="275" cy="255" r="9"/><circle cx="420" cy="300" r="12"/>
-            <circle cx="565" cy="330" r="8"/><circle cx="175" cy="440" r="6"/>
-            <circle cx="330" cy="420" r="9"/><circle cx="510" cy="490" r="11"/>
-            <circle cx="690" cy="455" r="7"/><circle cx="305" cy="575" r="7"/>
-            <circle cx="590" cy="610" r="9"/>
-        </g>
-        <circle class="neural-network-orbit" cx="420" cy="300" r="28"/>
-    </svg>
     <div class="container mx-auto px-6 relative z-10 pt-16">
         <div class="flex flex-col lg:flex-row items-center justify-between gap-12 py-16">
             <div class="lg:w-1/2 text-center lg:text-left" data-aos="fade-right" data-aos-duration="800">
@@ -974,9 +941,49 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.134.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.net.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.globe.min.js"></script>
 <script>
 // AOS
 AOS.init({duration:700,once:true,offset:60});
+
+// VANTA HERO BACKGROUND
+if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (window.VANTA && window.THREE) {
+        window.vantaNet = VANTA.NET({
+            el:'#vanta-net',
+            mouseControls:true,
+            touchControls:true,
+            gyroControls:false,
+            minHeight:200,
+            minWidth:200,
+            scale:1,
+            scaleMobile:1,
+            color:0x818cf8,
+            backgroundColor:0x0f172a,
+            points:12,
+            maxDistance:22,
+            spacing:18,
+            showDots:true
+        });
+        window.vantaGlobe = VANTA.GLOBE({
+            el:'#vanta-globe',
+            mouseControls:true,
+            touchControls:true,
+            gyroControls:false,
+            minHeight:200,
+            minWidth:200,
+            scale:1,
+            scaleMobile:1,
+            color:0x818cf8,
+            color2:0x34d399,
+            backgroundColor:0x0f172a,
+            backgroundAlpha:0,
+            size:1.1
+        });
+    }
+}
 
 // NAVBAR SCROLL
 const navbar=document.getElementById('navbar');
